@@ -1,0 +1,13 @@
+# VS Code
+.vscode/
+
+# Archivos temporales
+*.swp
+*.tmp
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos generados
+build/
